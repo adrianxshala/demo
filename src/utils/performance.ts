@@ -21,7 +21,7 @@ export const performanceMonitor = {
   },
 
   // Debounce function for performance
-  debounce: <T extends (...args: any[]) => any>(
+  debounce: <T extends (...args: unknown[]) => unknown>(
     func: T,
     wait: number
   ): ((...args: Parameters<T>) => void) => {
@@ -33,7 +33,7 @@ export const performanceMonitor = {
   },
 
   // Throttle function for performance
-  throttle: <T extends (...args: any[]) => any>(
+  throttle: <T extends (...args: unknown[]) => unknown>(
     func: T,
     limit: number
   ): ((...args: Parameters<T>) => void) => {
